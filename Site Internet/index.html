@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Culture Swap - Se connaître pour mieux s'entendre</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="fas fa-globe-americas me-2"></i>Culture Swap
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html"><i class="fas fa-home me-1"></i> Accueil</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="explore.html"><i class="fas fa-search me-1"></i> Explorer</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#testimony-form"><i class="fas fa-plus-circle me-1"></i> Ajouter un témoignage</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-section bg-light py-5">
+        <div class="container text-center">
+            <h1 class="display-4 fw-bold">
+                <i class="fas fa-hands-helping text-primary"></i> Culture Swap
+            </h1>
+            <p class="lead">Se connaître pour mieux s'entendre</p>
+            <p class="text-muted">Know each other to understand each other better</p>
+            <a href="#testimony-form" class="btn btn-primary btn-lg mt-3">
+                <i class="fas fa-share-alt me-2"></i>Partager votre histoire
+            </a>
+        </div>
+    </header>
+
+    <!-- Mission Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h2 class="fw-bold mb-4">Notre mission</h2>
+                    <p class="lead">Permettre à chacun de partager ses expériences culturelles, découvrir d'autres traditions et créer un dialogue authentique et enrichissant.</p>
+                    <p class="text-muted">Our mission is simple: to let everyone share their cultural experiences, discover other traditions, and create an authentic and enriching dialogue.</p>
+                </div>
+                <div class="col-lg-6">
+                    <img class="image" src="assets/photo_2025-07-30_19-52-48.jpg">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-5">Fonctionnalités clés</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body text-center">
+                            <div class="feature-icon bg-primary bg-opacity-10 text-primary rounded-circle p-3 mb-3 mx-auto">
+                                <i class="fas fa-edit fa-2x"></i>
+                            </div>
+                            <h5>Ajouter un témoignage</h5>
+                            <p class="text-muted">Vous pouvez facilement envoyer votre histoire via notre formulaire interactif.</p>
+                            <p class="text-muted small">Add your testimony: You can easily submit your story through our interactive form.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body text-center">
+                            <div class="feature-icon bg-primary bg-opacity-10 text-primary rounded-circle p-3 mb-3 mx-auto">
+                                <i class="fas fa-globe fa-2x"></i>
+                            </div>
+                            <h5>Explorer les cultures</h5>
+                            <p class="text-muted">Parcourez une large base de données de témoignages, filtrez par pays, thème ou langue.</p>
+                            <p class="text-muted small">Explore cultures: Browse a wide database of testimonies, filter by country, theme, or language.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body text-center">
+                            <div class="feature-icon bg-primary bg-opacity-10 text-primary rounded-circle p-3 mb-3 mx-auto">
+                                <i class="fas fa-mobile-alt fa-2x"></i>
+                            </div>
+                            <h5>Accessible partout</h5>
+                            <p class="text-muted">Accédez à Culture Swap sur mobile, tablette ou ordinateur avec une expérience fluide.</p>
+                            <p class="text-muted small">Responsive design: Access Culture Swap on mobile, tablet, or desktop with a seamless experience.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimony Form -->
+    <section id="testimony-form" class="py-5">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-5">Partagez votre expérience culturelle</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="card shadow">
+                        <div class="card-body p-4">
+                            <form id="addTestimonyForm">
+                                <div class="mb-3">
+                                    <label for="name" class="form-label">Votre nom / Your name</label>
+                                    <input type="text" class="form-control" id="name" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="country" class="form-label">Pays / Country</label>
+                                    <select class="form-select" id="country" required>
+                                        <option value="" selected disabled>Choisissez un pays / Select a country</option>
+                                        <option value="Senegal">Sénégal / Senegal</option>
+                                        <option value="France">France</option>
+                                        <option value="USA">États-Unis / USA</option>
+                                        <option value="Japan">Japon / Japan</option>
+                                        <option value="Brazil">Brésil / Brazil</option>
+                                        <option value="India">Inde / India</option>
+                                        <option value="South Africa">Afrique du Sud / South Africa</option>
+                                        <option value="Morocco">Maroc / Morocco</option>
+                                        <option value="Canada">Canada</option>
+                                        <option value="Australia">Australie / Australia</option>
+                                        <option value="other">Autre / Other</option>
+                                    </select>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="language" class="form-label">Langue du témoignage / Testimony language</label>
+                                    <select class="form-select" id="language" required>
+                                        <option value="french">Français</option>
+                                        <option value="english">English</option>
+                                        <option value="spanish">Español</option>
+                                        <option value="arabic">العربية</option>
+                                    </select>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="testimony" class="form-label">Votre témoignage / Your testimony</label>
+                                    <textarea class="form-control" id="testimony" rows="5" required></textarea>
+                                </div>
+                                <div class="d-grid">
+                                    <button type="submit" class="btn btn-primary">
+                                        <i class="fas fa-paper-plane me-2"></i>Envoyer / Submit
+                                    </button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recent Testimonies -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-5">Témoignages récents</h2>
+            <div class="row" id="testimonies-container">
+                <!-- Testimonies will be loaded here by JavaScript -->
+                <div class="col-12 text-center">
+                    <p class="text-muted">Aucun témoignage pour le moment. Soyez le premier à partager!</p>
+                    <p class="text-muted">No testimonies yet. Be the first to share!</p>
+                </div>
+            </div>
+            <div class="text-center mt-4">
+                <a href="explore.html" class="btn btn-outline-primary">
+                    <i class="fas fa-search me-2"></i>Explorer tous les témoignages
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5><i class="fas fa-globe-americas me-2"></i>Culture Swap</h5>
+                    <p>Votre pont vers le monde.<br>Your bridge to the world.</p>
+                </div>
+                <div class="col-md-3">
+                    <h5>Liens</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-white">Accueil</a></li>
+                        <li><a href="explore.html" class="text-white">Explorer</a></li>
+                        <li><a href="#testimony-form" class="text-white">Ajouter un témoignage</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h5>Suivez-nous</h5>
+                    <div class="social-icons">
+                        <a href="#" class="text-white me-2"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-white me-2"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-white me-2"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4 bg-light">
+            <div class="text-center">
+                <p class="mb-0">&copy; 2023 Culture Swap. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
